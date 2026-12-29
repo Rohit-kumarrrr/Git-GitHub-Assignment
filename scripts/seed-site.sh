@@ -136,7 +136,7 @@ HTML
     jay231217sin-arch vamrya czubekx navu1002 krushnpatel26 ratheediksha1-create akhandpratapyadav320-dotcom
     utkarsht1 ru-th-ux jaisharma1818 Keerthireddyy09 livingstun180-svg vansh-pathak-24 vanshgarg1403 gaganmakam
     rishav1singh ULohith27 harshaaaaa2008-glitch yaswanth-wq prometheusunderneath-ctrl reshmadreshmad651-crypto
-    s0ulreaper07 aniktiwariat-commits xdarkphoneix
+    s0ulreaper07 aniktiwariat-commits xdarkphoneix sohail6717 kookiemochi29
   `.trim().split(/\s+/));
   // each line is "NNN Name"; split it into a small number tag and the name (textContent, so no HTML gets in)
   items.forEach(li => {
